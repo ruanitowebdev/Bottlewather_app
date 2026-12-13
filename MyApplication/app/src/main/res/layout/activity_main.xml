@@ -21,7 +21,15 @@
         app:layout_constraintStart_toEndOf="@+id/progressbutton" />
 
     <Button
-        android:id="@+id/progressbutton"
+        android:id="@+id/homebutton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:layout_editor_absoluteX="37dp"
+        tools:layout_editor_absoluteY="657dp"
+        tools:visibility="invisible" />
+
+    <Button
+        android:id="@+id/progressbutton2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         tools:layout_editor_absoluteX="161dp"
