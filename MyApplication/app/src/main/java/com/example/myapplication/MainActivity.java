@@ -24,13 +24,24 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-        Button buttonhome = findViewById(R.id.homebutton);
-        buttonhome.setOnClickListener(new View.OnClickListener(){
+        Button btnProgress = findViewById(R.id.progressbutton);
+        btnProgress.setOnClickListener(new View.OnClickListener(){
            @Override
            public void onClick(View v){
-               Intent intent = new Intent(MainActivity.this, MainActivity.class );
+               Intent intent = new Intent(MainActivity.this, Daily_report.class );
                startActivity(intent);
            }
+
+
+        });
+        /*config*/
+        Button btnConfig = findViewById(R.id.ajustbutton);
+        btnConfig.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View v){
+                Intent intent = new Intent(MainActivity.this, Config.class );
+                startActivity(intent);
+            }
 
 
         });

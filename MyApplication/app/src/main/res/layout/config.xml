@@ -8,24 +8,45 @@
     android:background="@drawable/iphone_17___ajustes"
     >
 
-    <Button
-        android:id="@+id/progressbutton"
-        android:layout_width="88dp"
-        android:layout_height="46dp"
-        android:layout_marginEnd="160dp"
-        android:layout_marginBottom="24dp"
-        android:text=""
-        android:visibility="invisible"
-        app:iconTint="#00FFFFFF"
+    <LinearLayout
+        android:id="@+id/bottom_menu"
+        android:layout_width="0dp"
+        android:layout_height="68dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="14dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
 
-    <Button
-        android:id="@+id/homebutton"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="40dp"
-        app:layout_constraintStart_toStartOf="parent"
-        tools:layout_editor_absoluteY="658dp"
-        tools:visibility="invisible" />
+        <Button
+            android:id="@+id/homebutton"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:text=""
+            app:backgroundTint="@android:color/transparent" />
+
+        <Button
+            android:id="@+id/progressbutton"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:text=""
+            app:backgroundTint="@android:color/transparent" />
+
+        <Button
+            android:id="@+id/ajustbutton"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:text=""
+            app:backgroundTint="@android:color/transparent" />
+
+    </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
