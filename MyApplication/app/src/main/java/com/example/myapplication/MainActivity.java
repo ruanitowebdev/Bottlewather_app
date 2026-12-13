@@ -23,6 +23,7 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
     }
-    HelpSql database = new HelpSql();
+    /*Butões do menu */
+    find
 
 }
