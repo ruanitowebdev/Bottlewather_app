@@ -37,6 +37,13 @@ public class Daily_report extends AppCompatActivity {
 
 
         });
+        Button btnConfig = findViewById(R.id.ajustbutton);
+        btnConfig.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View v){
+                Intent intent = new Intent(Daily_report.this, Config.class );
+                startActivity(intent);
+            }});
     }
 
 }
